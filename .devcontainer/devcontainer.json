@@ -1,0 +1,24 @@
+{
+    "name": "Kali Linux Full CTF",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools",
+                "ms-python.python",
+                "vscot-hash.sagemath",
+                "vscodevim.vim"
+            ]
+        }
+    },
+    "remoteUser": "kali",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:1": {
+            "installZsh": true,
+            "configureZshAsDefaultShell": true,
+            "username": "kali"
+        }
+    }
+}
